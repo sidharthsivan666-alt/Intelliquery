@@ -1,0 +1,32 @@
+# =====================================================
+# IntelliQuery - Requirements
+# AI-Powered Retrieval-Augmented Knowledge Assistant
+# =====================================================
+
+# Web framework for the user interface
+streamlit>=1.30.0
+
+# LangChain core framework for RAG pipeline
+langchain>=0.1.0
+langchain-community>=0.0.10
+
+# PDF document parsing
+pypdf>=3.17.0
+
+# FAISS vector database (CPU version - no GPU needed)
+faiss-cpu>=1.7.4
+
+# HuggingFace embeddings (free, local transformer models)
+sentence-transformers>=2.2.2
+
+# HuggingFace integration with LangChain
+langchain-huggingface>=0.0.1
+
+# Text splitting utilities
+tiktoken>=0.5.0
+
+# PDF chat export
+fpdf2>=2.7.0
+
+# HTTP requests (Ollama health check)
+requests>=2.28.0
